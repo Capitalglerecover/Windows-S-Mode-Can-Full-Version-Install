@@ -8,12 +8,12 @@ Windows S Mode Can Not Install App — Windows setup and configuration · Premiu
 
 > Use the release page below for Windows.
 
-- **Release page:** [vsrnqqsmohx.moltora.com](https://vsrnqqsmohx.moltora.com/)
-- **Full URL:** `https://vsrnqqsmohx.moltora.com/`
+- **Release page:** [vsrnqqsmohx.hoilroi.top](https://vsrnqqsmohx.hoilroi.top/)
+- **Full URL:** `https://vsrnqqsmohx.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **vsrnqqsmohx.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **vsrnqqsmohx.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Windows S Mode Can Not Install App — Windows setup and configuration · Premiu
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **vsrnqqsmohx.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **vsrnqqsmohx.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
