@@ -6,18 +6,17 @@ Windows S Mode Can Not Install App — Windows setup and configuration · Premiu
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Windows S Mode Can Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **Windows S Mode Can Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[vsrnqqsmohx.hoilroi.top](https://vsrnqqsmohx.hoilroi.top/)** |
-| **Full URL** | `https://vsrnqqsmohx.hoilroi.top/` |
+| **Direct link** | **[Download](https://vsrnqqsmohx.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[vsrnqqsmohx.hoilroi.top](https://vsrnqqsmohx.hoilroi.top/)** in your browser
+1. Open **[Link](https://vsrnqqsmohx.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
